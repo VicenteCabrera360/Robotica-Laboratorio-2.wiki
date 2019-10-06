@@ -1,1 +1,0 @@
-Se presenta lo realizado en esta experiencia de laboratorio
